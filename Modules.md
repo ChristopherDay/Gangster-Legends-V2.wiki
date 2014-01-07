@@ -58,3 +58,5 @@ If you want the module to do something (for example commit a crime) you need to 
 ### Method Data
 
 Rather then use `$_GET` and `$_POST` the script uses `$this->methodData->{variable}` these have to be registered at the start of the script by defining the `public $allowedMethods` variable. When defining your methods you need to do it in this format `public $allowedMethods = array('varibleKey'=>array('type'=>'(post|get)'), 'varibleKey2'=>array('type'=>'(post|get)'));`. Once you have defined the allowed methods they will be available to use in `$this->methodData`.
+
+_The `action` method is pre-defined so you dont need to add it to everypage._
