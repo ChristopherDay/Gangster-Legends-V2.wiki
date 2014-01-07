@@ -1,0 +1,1 @@
+Welcome to the Gangster-Legends-V2 wiki!
