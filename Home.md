@@ -1,1 +1,1 @@
-Welcome to the Gangster-Legends-V2 wiki!
+Welcome to the Gangster-Legends-V2 wiki, i will be adding more information as it becomes available. If you need help in a certain area feel free to email me at dayo@cddesigns.org.
