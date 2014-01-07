@@ -7,3 +7,8 @@ Welcome to the Gangster-Legends-V2 wiki, i will be adding more information as it
  * [How to install](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/How-to-install)
  * [Classes](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Classes)
  * [Modules](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Modules)
+
+### Live Demo
+**URL:** [_demo_](http://www.cdhost.co.uk/my_sites/gangsterlegendsv2/)
+
+**Username:** _admin_ **Password:** _adminPass_
