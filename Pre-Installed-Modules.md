@@ -1,5 +1,3 @@
-### Pre-installed modules
-
 Gangster Legends ship with several modules pre-installed, these include 
 
  * **bullets** - A place where the user can buy bullets, diffrent locations can have diffrent prices/bullets in stock.
