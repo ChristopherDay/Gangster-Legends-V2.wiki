@@ -1,8 +1,14 @@
-Modules consist of two files, one for the template and one for the functionality. The modules template is stored in `template/modules/{modulename}.php` and the module functionality at `modules/{modulename}.inc.php`
+When creating a module all files relating to that module should be stored in `modules/{moduleName}/`. Each module requires a `moduleInfo.php` file, for more information on this file go [Here](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/moduleInfo). 
+
+Within this folder you can also have the following files:
+
+- `{moduleName}.inc.php` - This is the core controller file for your module, here you make your DB calls and send parameters to the templating engine so that they can be rendered on the page.
+- `{moduleName}.tpl.php` - This file contains all templating elements for this module. This is used for the game and admin controllers. For more information on templating go [here](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/templating)
+- `{moduleName}.admin.php` - This is like `{moduleName}.inc.php`  but this determines what the admin can edit for this module 
 
 ### Example module template file
-```php
 
+```php
 <?php
 
     class blankTemplate extends template {
@@ -27,6 +33,7 @@ As you can see you need to declare a few variables
 You can make your own custom elements for use in the modules functionality all you have to do is make a public variable and give its value the HTML you want to output, if you want to bind variables to the html you can use `{var1}, {var2}, {var3} etc ... `, when we build an element from this later the varibles will be replaced with what you want.
 
 ### Example of module functionality
+
 ```php
 <?php
 
