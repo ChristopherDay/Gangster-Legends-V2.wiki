@@ -95,7 +95,7 @@ Output:
 ```php
 echo $this->page->buildElement("exampletemplateObject", array(
     "bad_bbcode" => "[b]<em>Hello</em>[b]",
-    "bad_bbcode" => "[b][i]Hello[/i][b]"
+    "good_bbcode" => "[b][i]Hello[/i][b]"
 ));
 
 // Outputs:
