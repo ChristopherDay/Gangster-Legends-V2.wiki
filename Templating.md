@@ -103,6 +103,7 @@ echo $this->page->buildElement("exampletemplateObject", array(
 // Good: <strong><em>Hello</em></strong>
 ```
 
+_For a list of bb codes visit: http://nbbc.sourceforge.net/readme.php?page=bbc_
 
 
 ### Conditionals
