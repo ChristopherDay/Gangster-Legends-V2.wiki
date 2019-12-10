@@ -8,6 +8,7 @@ Welcome to the Gangster-Legends-V2 wiki, i will be adding more information as it
  * [Classes](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Classes)
  * [Pre-installed Modules](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/PreInstalledModules)
  * [Modules](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Modules)
+ * [Hooks](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Hooks)
 
 ### Live Demo
 **URL:** [_demo_](http://www.cdhost.co.uk/my_sites/gangsterlegendsv2/)
