@@ -73,10 +73,10 @@ Rather then use `$_GET` and `$_POST` the script uses `$this->methodData->{variab
 ```php
 public $allowedMethods = array(
     // $_POST["firstAllowedKey"] becomes $this->methodData->firstAllowedKey
-    'firstAllowedKey'	=> array('type'=>'post'),
+    'firstAllowedKey' => array('type'=>'post'),
     
     // $_GET["secondKey"] becomes $this->methodData->secondKey
-    'secondKey'			=> array('type'=>'get') 	
+    'secondKey' => array('type'=>'get') 	
     
 );
 ```
