@@ -1,5 +1,3 @@
-# Hooks
-
 Gangster Legends Supports Several types of hooks you can find more information about these below
 
 - [Module Loading](https://github.com/ChristopherDay/Gangster-Legends-V2/wiki/Hooks.moduleLoading)
