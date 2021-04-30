@@ -35,7 +35,7 @@ $user->set("US_money", 0);
 
 #### `$user->add($stat, $value)`
 
-The same as `$user->set()$stat, $value` but it will add the `$value` to the existing database record, if the  user with ID 10 already had $1,000 and you ran the code below the user would have $1,500
+The same as `$user->set($stat, $value)` but it will add the `$value` to the existing database record, if the  user with ID 10 already had $1,000 and you ran the code below the user would have $1,500
 
 ```php
 $user = new User(10);
